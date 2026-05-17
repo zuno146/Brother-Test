@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Professional Git & GitHub Test</title>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right,#dbeafe,#f5d0fe);
+    padding: 40px;
+}
+
+.container{
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align: center;
+    color: #6b21a8;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    text-align: center;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.question-box{
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 2px solid #eee;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.question-box:hover{
+    border-color: #c084fc;
+    transform: scale(1.01);
+}
+
+.question{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #111827;
+}
+
+input[type="text"]{
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+input[type="text"]:focus{
+    border-color: #9333ea;
+}
+
+.option{
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.result{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.correct{
+    color: green;
+}
+
+.wrong{
+    color: red;
+}
+
+button{
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background-color: #7e22ce;
+    color: white;
+    font-size: 18px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #5b21b6;
+}
+
+#final-score{
+    text-align: center;
+    margin-top: 25px;
+    font-size: 28px;
+    color: #111827;
+}
+
+.project{
+    margin-top: 35px;
+    padding: 20px;
+    background-color: #f3e8ff;
+    border-left: 6px solid #7e22ce;
+    border-radius: 12px;
+}
+
+.project h2{
+    margin-bottom: 10px;
+    color: #581c87;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Git & GitHub Test</h1>
+
+<p class="subtitle">
+Frontend Beginner Assessment
+</p>
+
+<!-- Q1 -->
+
+<div class="question-box">
+
+<p class="question">
+Q1: What Is Git?
+</p>
+
+<input
+type="text"
+id="q1"
+placeholder="Write Your Answer Here">
+
+<div id="result1" class="result"></div>
+
+</div>
+
+<!-- Q2 -->
+
+<div class="question-box">
+
+<p class="question">
+Q2: What Is GitHub?
+</p>
+
+<input
+type="text"
+id="q2"
+placeholder="Write Your Answer Here">
+
+<div id="result2" class="result"></div>
+
+</div>
+
+<!-- Q3 -->
+
+<div class="question-box">
+
+<p class="question">
+Q3: How Many Types Of Repo?
+</p>
+
+<div class="option">
+<input type="radio" name="q3" value="Three">
+Three
+</div>
+
+<div class="option">
+<input type="radio" name="q3" value="Two">
+Two
+</div>
+
+<div class="option">
+<input type="radio" name="q3" value="Five">
+Five
+</div>
+
+<div id="result3" class="result"></div>
+
+</div>
+
+<!-- Q4 -->
+
+<div class="question-box">
+
+<p class="question">
+Q4: Name The Types Of Repo
+</p>
+
+<input
+type="text"
+id="q4"
+placeholder="Write Your Answer Here">
+
+<div id="result4" class="result"></div>
+
+</div>
+
+<!-- Q5 -->
+
+<div class="question-box">
+
+<p class="question">
+Q5: What Is The Full Form Of Repo?
+</p>
+
+<div class="option">
+<input
+type="radio"
+name="q5"
+value="Render">
+Render
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q5"
+value="Republish">
+Republish
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q5"
+value="Repository">
+Repository
+</div>
+
+<div id="result5" class="result"></div>
+
+</div>
+
+<!-- Q6 -->
+
+<div class="question-box">
+
+<p class="question">
+Q6: What Is The Shortcut Key Of Terminal?
+</p>
+
+<div class="option">
+<input
+type="radio"
+name="q6"
+value="Ctrl+Shift+`">
+Ctrl+Shift+`
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q6"
+value="Ctrl+Shift">
+Ctrl+Shift
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q6"
+value="Ctrl+~">
+Ctrl+~
+</div>
+
+<div id="result6" class="result"></div>
+
+</div>
+
+<!-- Q7 -->
+
+<div class="question-box">
+
+<p class="question">
+Q7: Why We Use CLS?
+</p>
+
+<div class="option">
+<input
+type="radio"
+name="q7"
+value="To Skip Command">
+To Skip Command
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q7"
+value="To Hide Command">
+To Hide Command
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q7"
+value="To Clear Command">
+To Clear Command
+</div>
+
+<div id="result7" class="result"></div>
+
+</div>
+
+<!-- Q8 -->
+
+<div class="question-box">
+
+<p class="question">
+Q8: Repo Represent As?
+</p>
+
+<div class="option">
+<input
+type="radio"
+name="q8"
+value="Folder">
+Folder
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q8"
+value="File">
+File
+</div>
+
+<div class="option">
+<input
+type="radio"
+name="q8"
+value="Zip Folder">
+Zip Folder
+</div>
+
+<div id="result8" class="result"></div>
+
+</div>
+
+<button onclick="checkTest()">
+Submit Test
+</button>
+
+<h2 id="final-score"></h2>
+
+<div class="project">
+
+<h2>Project Assignment</h2>
+
+<p>
+Create A BioData Using HTML,
+Upload It On GitHub,
+Generate The Link
+And Send The Link.
+</p>
+
+</div>
+
+</div>
+
+<script>
+
+function checkTest(){
+
+    let score = 0;
+
+    const correctAnswers = {
+
+        q1: "git is a open source version controling system.",
+        q2: "github is a platform where we save our code.",
+        q4: "private , public.",
+        q3: "Two",
+        q5: "Repository",
+        q6: "Ctrl+Shift+`",
+        q7: "To Clear Command",
+        q8: "Folder"
+
+    };
+
+    function checkText(id, correct, resultId){
+
+        let user = document.getElementById(id).value.toLowerCase().trim();
+        let result = document.getElementById(resultId);
+
+        if(user === correct){
+
+            result.innerHTML = "✅ Correct +10";
+            result.className = "result correct";
+            return 10;
+
+        } else {
+
+            result.innerHTML = "❌ Wrong -10";
+            result.className = "result wrong";
+            return 0;   // ❗ ONLY 10 MARKS CUT (no negative)
+        }
+
+    }
+
+    function checkRadio(name, correct, resultId){
+
+        let selected = document.querySelector('input[name="'+name+'"]:checked');
+        let result = document.getElementById(resultId);
+
+        if(!selected){
+
+            result.innerHTML = "⚠️ Not Selected -10";
+            result.className = "result wrong";
+            return 0;
+        }
+
+        if(selected.value === correct){
+
+            result.innerHTML = "✅ Correct +10";
+            result.className = "result correct";
+            return 10;
+
+        } else {
+
+            result.innerHTML = "❌ Wrong -10";
+            result.className = "result wrong";
+            return 0;   // ❗ ONLY 10 MARKS CUT
+        }
+
+    }
+
+    // TOTAL CALCULATION
+    score += checkText("q1", correctAnswers.q1, "result1");
+    score += checkText("q2", correctAnswers.q2, "result2");
+    score += checkText("q4", correctAnswers.q4, "result4");
+
+    score += checkRadio("q3", correctAnswers.q3, "result3");
+    score += checkRadio("q5", correctAnswers.q5, "result5");
+    score += checkRadio("q6", correctAnswers.q6, "result6");
+    score += checkRadio("q7", correctAnswers.q7, "result7");
+    score += checkRadio("q8", correctAnswers.q8, "result8");
+
+    // FINAL OUTPUT
+    document.getElementById("final-score").innerHTML =
+    "🎉 Your Score: " + score + " / 80";
+
+}
+
+</script>
+
+</body>
+</html>
